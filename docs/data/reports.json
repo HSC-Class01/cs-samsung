@@ -1,5 +1,15 @@
 [
   {
+    "category": "quarterly",
+    "period_label": "2026 3Q",
+    "report_code": "11014",
+    "year": 2026,
+    "report_name": "분기보고서 (2026.09)",
+    "receipt_no": "20261116001482",
+    "filed_at": "20261116",
+    "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001482"
+  },
+  {
     "category": "half-year",
     "period_label": "2026 상반기",
     "report_code": "11012",

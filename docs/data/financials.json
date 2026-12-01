@@ -882,6 +882,27 @@
     "roa": 9.430717377350073
   },
   {
+    "period": "2026 3Q",
+    "period_label": "2026 3Q",
+    "year": 2026,
+    "category": "quarterly",
+    "receipt_no": "20261116001482",
+    "revenue": 195253209000000,
+    "operating_income": 107440482000000,
+    "net_income": 75136138000000,
+    "assets": 791841881000000,
+    "liabilities": 177730304000000,
+    "equity": 614111577000000,
+    "current_assets": 414446231000000,
+    "current_liabilities": 133767049000000,
+    "operating_margin": 55.026231092570676,
+    "net_margin": 38.481384446798,
+    "roe": 12.23493267576032,
+    "debt_to_equity": 28.94104437311398,
+    "current_ratio": 309.8268475669221,
+    "roa": 9.488780500611082
+  },
+  {
     "period": "2026 1Q",
     "period_label": "2026 1Q",
     "year": 2026,
